@@ -1,0 +1,161 @@
+{
+    "experiment": "5-fold stratified cross-validation",
+    "model": "LogisticRegressionScratch",
+    "development_samples": 519,
+    "number_of_features": 11,
+    "features": [
+        "age",
+        "Medu",
+        "Fedu",
+        "traveltime",
+        "studytime",
+        "failures",
+        "absences",
+        "schoolsup",
+        "famsup",
+        "internet",
+        "higher"
+    ],
+    "folds": 5,
+    "random_seed": 44,
+    "class_weight": "balanced",
+    "l2": 0.01,
+    "epochs": 3000,
+    "learning_rate": 0.05,
+    "threshold": 0.5,
+    "fold_results": [
+        {
+            "accuracy": 0.7307692307692307,
+            "precision": 0.3,
+            "recall": 0.5625,
+            "f1_score": 0.3913043478260869,
+            "confusion_matrix": [
+                [
+                    67,
+                    21
+                ],
+                [
+                    7,
+                    9
+                ]
+            ],
+            "roc_auc": 0.7436079545454546,
+            "fold": 1,
+            "training_samples": 415,
+            "validation_samples": 104,
+            "at_risk_validation_samples": 16
+        },
+        {
+            "accuracy": 0.7884615384615384,
+            "precision": 0.375,
+            "recall": 0.5625,
+            "f1_score": 0.45,
+            "confusion_matrix": [
+                [
+                    73,
+                    15
+                ],
+                [
+                    7,
+                    9
+                ]
+            ],
+            "roc_auc": 0.8600852272727273,
+            "fold": 2,
+            "training_samples": 415,
+            "validation_samples": 104,
+            "at_risk_validation_samples": 16
+        },
+        {
+            "accuracy": 0.7692307692307693,
+            "precision": 0.34615384615384615,
+            "recall": 0.5625,
+            "f1_score": 0.4285714285714286,
+            "confusion_matrix": [
+                [
+                    71,
+                    17
+                ],
+                [
+                    7,
+                    9
+                ]
+            ],
+            "roc_auc": 0.7556818181818182,
+            "fold": 3,
+            "training_samples": 415,
+            "validation_samples": 104,
+            "at_risk_validation_samples": 16
+        },
+        {
+            "accuracy": 0.7115384615384616,
+            "precision": 0.25,
+            "recall": 0.4375,
+            "f1_score": 0.3181818181818182,
+            "confusion_matrix": [
+                [
+                    67,
+                    21
+                ],
+                [
+                    9,
+                    7
+                ]
+            ],
+            "roc_auc": 0.7144886363636364,
+            "fold": 4,
+            "training_samples": 415,
+            "validation_samples": 104,
+            "at_risk_validation_samples": 16
+        },
+        {
+            "accuracy": 0.7669902912621359,
+            "precision": 0.375,
+            "recall": 0.75,
+            "f1_score": 0.5,
+            "confusion_matrix": [
+                [
+                    67,
+                    20
+                ],
+                [
+                    4,
+                    12
+                ]
+            ],
+            "roc_auc": 0.7974137931034483,
+            "fold": 5,
+            "training_samples": 416,
+            "validation_samples": 103,
+            "at_risk_validation_samples": 16
+        }
+    ],
+    "summary": {
+        "accuracy": {
+            "mean": 0.7533980582524272,
+            "std": 0.03134150941566462,
+            "formatted": "0.7534 \u00b1 0.0313"
+        },
+        "precision": {
+            "mean": 0.3292307692307692,
+            "std": 0.05387018694435836,
+            "formatted": "0.3292 \u00b1 0.0539"
+        },
+        "recall": {
+            "mean": 0.575,
+            "std": 0.11180339887498948,
+            "formatted": "0.5750 \u00b1 0.1118"
+        },
+        "f1_score": {
+            "mean": 0.4176115189158667,
+            "std": 0.06807225532615202,
+            "formatted": "0.4176 \u00b1 0.0681"
+        },
+        "roc_auc": {
+            "mean": 0.774255485893417,
+            "std": 0.05647871349184165,
+            "formatted": "0.7743 \u00b1 0.0565"
+        }
+    },
+    "methodology": "The original 20% test split was excluded. Each fold uses its own training-only feature scaler. The classification threshold and hyperparameters were fixed before running cross-validation. The development data has previously been used for model selection, so these results are not a fully independent final evaluation."
+}

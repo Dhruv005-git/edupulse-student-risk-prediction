@@ -1,0 +1,42 @@
+{
+    "experiment": "Class weighting vs random oversampling",
+    "threshold": 0.5,
+    "training_rows_original": 415,
+    "training_rows_oversampled": 702,
+    "validation_rows": 104,
+    "class_weighted": {
+        "accuracy": 0.8077,
+        "precision": 0.4231,
+        "recall": 0.6875,
+        "f1_score": 0.5238,
+        "roc_auc": 0.7479,
+        "confusion_matrix": [
+            [
+                73,
+                15
+            ],
+            [
+                5,
+                11
+            ]
+        ]
+    },
+    "random_oversampling": {
+        "accuracy": 0.7404,
+        "precision": 0.2963,
+        "recall": 0.5,
+        "f1_score": 0.3721,
+        "roc_auc": 0.7429,
+        "confusion_matrix": [
+            [
+                69,
+                19
+            ],
+            [
+                8,
+                8
+            ]
+        ]
+    },
+    "note": "Validation set was not resampled. Test set was not used for model selection."
+}

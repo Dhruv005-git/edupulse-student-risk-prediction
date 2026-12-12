@@ -1,0 +1,31 @@
+{
+    "selected_model": "Scratch Logistic Regression",
+    "class_weight": "balanced",
+    "threshold": 0.5,
+    "selection_metric": "validation_f1_score",
+    "validation_results": {
+        "accuracy": 0.8077,
+        "precision": 0.4231,
+        "recall": 0.6875,
+        "f1_score": 0.5238,
+        "roc_auc": 0.7479,
+        "confusion_matrix": [
+            [
+                73,
+                15
+            ],
+            [
+                5,
+                11
+            ]
+        ]
+    },
+    "alternative": {
+        "method": "Random oversampling",
+        "threshold": 0.4,
+        "validation_f1_score": 0.4528,
+        "validation_recall": 0.75,
+        "validation_precision": 0.3243
+    },
+    "note": "Selection was based on validation results. The existing test results were previously inspected during development and are exploratory."
+}

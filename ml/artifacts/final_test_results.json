@@ -1,0 +1,17 @@
+{
+    "accuracy": 0.7615,
+    "precision": 0.3333,
+    "recall": 0.55,
+    "f1_score": 0.4151,
+    "roc_auc": 0.7709,
+    "confusion_matrix": [
+        [
+            88,
+            22
+        ],
+        [
+            9,
+            11
+        ]
+    ]
+}

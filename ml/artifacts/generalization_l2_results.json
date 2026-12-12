@@ -1,0 +1,239 @@
+{
+    "selected_class_weighting": "balanced",
+    "generalization_check": {
+        "l2": 0.01,
+        "threshold": 0.5,
+        "train_metrics": {
+            "accuracy": 0.7735,
+            "precision": 0.375,
+            "recall": 0.7031,
+            "f1_score": 0.4891,
+            "confusion_matrix": [
+                [
+                    276,
+                    75
+                ],
+                [
+                    19,
+                    45
+                ]
+            ]
+        },
+        "validation_metrics": {
+            "accuracy": 0.8077,
+            "precision": 0.4231,
+            "recall": 0.6875,
+            "f1_score": 0.5238,
+            "confusion_matrix": [
+                [
+                    73,
+                    15
+                ],
+                [
+                    5,
+                    11
+                ]
+            ]
+        },
+        "final_train_bce": 0.538416,
+        "final_validation_bce": 0.584068,
+        "note": "Training and validation metrics use the same threshold of 0.5. BCE curves are unweighted; class weights affect model fitting only."
+    },
+    "l2_experiments": [
+        {
+            "l2": 0.0,
+            "train_metrics": {
+                "accuracy": 0.7759,
+                "precision": 0.3782,
+                "recall": 0.7031,
+                "f1_score": 0.4918,
+                "confusion_matrix": [
+                    [
+                        277,
+                        74
+                    ],
+                    [
+                        19,
+                        45
+                    ]
+                ]
+            },
+            "validation_metrics": {
+                "accuracy": 0.7981,
+                "precision": 0.4074,
+                "recall": 0.6875,
+                "f1_score": 0.5116,
+                "confusion_matrix": [
+                    [
+                        72,
+                        16
+                    ],
+                    [
+                        5,
+                        11
+                    ]
+                ]
+            },
+            "train_bce": 0.539775,
+            "validation_bce": 0.587567,
+            "weight_l2_norm": 1.185372
+        },
+        {
+            "l2": 0.001,
+            "train_metrics": {
+                "accuracy": 0.7759,
+                "precision": 0.3782,
+                "recall": 0.7031,
+                "f1_score": 0.4918,
+                "confusion_matrix": [
+                    [
+                        277,
+                        74
+                    ],
+                    [
+                        19,
+                        45
+                    ]
+                ]
+            },
+            "validation_metrics": {
+                "accuracy": 0.7981,
+                "precision": 0.4074,
+                "recall": 0.6875,
+                "f1_score": 0.5116,
+                "confusion_matrix": [
+                    [
+                        72,
+                        16
+                    ],
+                    [
+                        5,
+                        11
+                    ]
+                ]
+            },
+            "train_bce": 0.539562,
+            "validation_bce": 0.587125,
+            "weight_l2_norm": 1.174724
+        },
+        {
+            "l2": 0.01,
+            "train_metrics": {
+                "accuracy": 0.7735,
+                "precision": 0.375,
+                "recall": 0.7031,
+                "f1_score": 0.4891,
+                "confusion_matrix": [
+                    [
+                        276,
+                        75
+                    ],
+                    [
+                        19,
+                        45
+                    ]
+                ]
+            },
+            "validation_metrics": {
+                "accuracy": 0.8077,
+                "precision": 0.4231,
+                "recall": 0.6875,
+                "f1_score": 0.5238,
+                "confusion_matrix": [
+                    [
+                        73,
+                        15
+                    ],
+                    [
+                        5,
+                        11
+                    ]
+                ]
+            },
+            "train_bce": 0.538416,
+            "validation_bce": 0.584068,
+            "weight_l2_norm": 1.092364
+        },
+        {
+            "l2": 0.1,
+            "train_metrics": {
+                "accuracy": 0.7711,
+                "precision": 0.3628,
+                "recall": 0.6406,
+                "f1_score": 0.4633,
+                "confusion_matrix": [
+                    [
+                        279,
+                        72
+                    ],
+                    [
+                        23,
+                        41
+                    ]
+                ]
+            },
+            "validation_metrics": {
+                "accuracy": 0.7692,
+                "precision": 0.3333,
+                "recall": 0.5,
+                "f1_score": 0.4,
+                "confusion_matrix": [
+                    [
+                        72,
+                        16
+                    ],
+                    [
+                        8,
+                        8
+                    ]
+                ]
+            },
+            "train_bce": 0.546653,
+            "validation_bce": 0.580404,
+            "weight_l2_norm": 0.729383
+        },
+        {
+            "l2": 1.0,
+            "train_metrics": {
+                "accuracy": 0.7831,
+                "precision": 0.375,
+                "recall": 0.6094,
+                "f1_score": 0.4643,
+                "confusion_matrix": [
+                    [
+                        286,
+                        65
+                    ],
+                    [
+                        25,
+                        39
+                    ]
+                ]
+            },
+            "validation_metrics": {
+                "accuracy": 0.7788,
+                "precision": 0.3704,
+                "recall": 0.625,
+                "f1_score": 0.4651,
+                "confusion_matrix": [
+                    [
+                        71,
+                        17
+                    ],
+                    [
+                        6,
+                        10
+                    ]
+                ]
+            },
+            "train_bce": 0.616036,
+            "validation_bce": 0.625528,
+            "weight_l2_norm": 0.244067
+        }
+    ],
+    "interpretation_guide": {
+        "possible_overfitting": "Training loss is much lower than validation loss, or training metrics are substantially better than validation.",
+        "possible_underfitting": "Both training and validation performance are poor.",
+        "regularization": "Increasing L2 penalizes large coefficients. Excessively large L2 can underfit; the best value should be chosen using validation performance, not the test set."
+    }
+}
