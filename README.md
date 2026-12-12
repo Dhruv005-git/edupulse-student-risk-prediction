@@ -15,6 +15,13 @@ The project uses **Logistic Regression implemented from scratch using NumPy**, w
 - Interactive web interface built with React.
 - Flask REST API for serving predictions.
 
+## Sceenshots
+
+<img width="1879" height="906" alt="image" src="https://github.com/user-attachments/assets/16d4c7d7-a40d-43cc-b7ba-b289e18bfda9" />
+<img width="1485" height="694" alt="image" src="https://github.com/user-attachments/assets/131d8063-4702-4bf7-a855-b98e6a14e976" />
+<img width="1473" height="787" alt="image" src="https://github.com/user-attachments/assets/ac8ee140-6ef6-4e14-ba2a-fc478351a5ae" />
+
+
 ## Tech Stack
 
 | Component | Technologies |
